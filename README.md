@@ -2,6 +2,8 @@
 
 Une todo list simple, propre et lisible, construite avec React + Vite, Tailwind CSS et Framer Motion.
 
+Cette application est un mini projet React orienté production. Elle utilise des composants fonctionnels, les hooks React, Tailwind CSS pour une UI moderne de type SaaS Dashboard, et la persistance locale via localStorage. Elle est déployée en production avec un pipeline simple via Vite.
+
 ## Prérequis
 
 - Node.js 18+

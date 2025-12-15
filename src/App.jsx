@@ -176,6 +176,28 @@ export default function App() {
                 </AnimatePresence>
               </motion.button>
             </div>
+            {/* Liens démo + GitHub et mention */}
+            <div className="mt-2 flex flex-wrap items-center gap-2 sm:gap-3">
+              <span className="text-xs sm:text-sm text-neutral-700 dark:text-white/70">✨ Projet personnel – React + Tailwind</span>
+              <a
+                href="https://react-todo-mocha-ten.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ouvrir la démo (nouvel onglet)"
+                className="inline-flex items-center gap-1 px-3 py-1.5 rounded-2xl border text-xs sm:text-sm bg-neutral-100/70 dark:bg-neutral-700 text-neutral-800 dark:text-white/80 hover:bg-neutral-200 dark:hover:bg-neutral-600 border-neutral-300 dark:border-neutral-700 focus:outline-none focus:ring-2 focus:ring-blue-600"
+              >
+                <span aria-hidden>🔗</span> Démo
+              </a>
+              <a
+                href="https://github.com/matrochet/react-todo"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ouvrir le dépôt GitHub (nouvel onglet)"
+                className="inline-flex items-center gap-1 px-3 py-1.5 rounded-2xl border text-xs sm:text-sm bg-neutral-100/70 dark:bg-neutral-700 text-neutral-800 dark:text-white/80 hover:bg-neutral-200 dark:hover:bg-neutral-600 border-neutral-300 dark:border-neutral-700 focus:outline-none focus:ring-2 focus:ring-blue-600"
+              >
+                <span aria-hidden>🧑‍💻</span> GitHub
+              </a>
+            </div>
             <div className="mt-4 border-t border-neutral-300 dark:border-neutral-700"></div>
             <p className="text-sm text-neutral-700 dark:text-white/70 mt-2">Simple, propre et lisible.</p>
 
