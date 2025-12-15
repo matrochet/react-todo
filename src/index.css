@@ -1,0 +1,13 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+/* Réinitialise le style template Vite pour laisser Tailwind gérer le design */
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  margin: 0;
+}
